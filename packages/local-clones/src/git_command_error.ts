@@ -9,6 +9,12 @@ export class GitCommandError extends Error {
     if (result.stderr.match(/SAML SSO(.|\s)*URL returned error: 403/)) {
       return new AccessDenied('Please enable SSO for your token.')
     }
+    if (result.stderr.match(/Authentication failed|Invalid username or (password|token)/)) {
+      return new AccessDenied('The server rejected the credentials.')
+    }
+    if (result.stderr.match(/Permission to (.*) denied|The requested URL returned error: 403/)) {
+      return new AccessDenied('The credentials do not have permission to access this repository.')
+    }
     if (
       result.stderr.match(
         /Another git process seems to be running in this repository|shallow file has changed since we read it/

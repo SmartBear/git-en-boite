@@ -34,6 +34,46 @@ fatal: unable to access 'https://github.com/smartbear/git-en-boite-test-private.
       assertThat(error.message, equalTo('Please enable SSO for your token.'))
     })
 
+    it('returns AccessDenied for an expired or invalid token', () => {
+      const error = GitCommandError.for(
+        'ls-remote',
+        ['https://an-expired-token@github.com/smartbear/git-en-boite-test-private.git'],
+        {
+          exitCode: 128,
+          stdout: '',
+          stderr: `remote: Invalid username or password.
+fatal: Authentication failed for 'https://github.com/smartbear/git-en-boite-test-private.git/'`,
+        }
+      )
+      assertThat(error, is(instanceOf(AccessDenied)))
+      assertThat(error.message, equalTo('The server rejected the credentials.'))
+    })
+
+    it('returns AccessDenied for a token without write permission', () => {
+      const error = GitCommandError.for(
+        'push',
+        ['https://a-read-only-token@github.com/smartbear/git-en-boite-test-private.git', 'refs/temp/check'],
+        {
+          exitCode: 128,
+          stdout: '',
+          stderr: `remote: Permission to smartbear/git-en-boite-test-private.git denied to a-bot.
+fatal: unable to access 'https://github.com/smartbear/git-en-boite-test-private.git/': The requested URL returned error: 403`,
+        }
+      )
+      assertThat(error, is(instanceOf(AccessDenied)))
+      assertThat(error.message, equalTo('The credentials do not have permission to access this repository.'))
+    })
+
+    it('returns a GitCommandError for a repository that does not exist', () => {
+      const error = GitCommandError.for('ls-remote', ['https://github.com/smartbear/does-not-exist.git'], {
+        exitCode: 128,
+        stdout: '',
+        stderr: `remote: Repository not found.
+fatal: repository 'https://github.com/smartbear/does-not-exist.git/' not found`,
+      })
+      assertThat(error, is(instanceOf(GitCommandError)))
+    })
+
     it(`returns ${LockedByAnotherProcess.name} when a shallow.lock file was detected`, () => {
       const error = GitCommandError.for('fetch', ['https://github.com/smartbear/some-repo.git'], {
         exitCode: 128,
