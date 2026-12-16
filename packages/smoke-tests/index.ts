@@ -74,7 +74,7 @@ describe(`Smoke tests on ${url}`, function () {
     const response = await fetch(`${url}/repos/${repoId}`)
     const { branches } = await response.json()
     assertThat(branches, not(empty()))
-    assertThat(branches, hasItem(hasProperties({ name: 'main' })))
+    assertThat(branches, hasItem(hasProperties({ name: 'master' })))
   })
 
   it('Commits a file', async () => {
