@@ -74,8 +74,16 @@ describe(`Smoke tests on ${url}`, function () {
     const response = await fetch(`${url}/repos/${repoId}`)
     const { branches } = await response.json()
     assertThat(branches, not(empty()))
-    assertThat(branches, hasItem(hasProperties({ name: 'main' })))
+    const defaultBranch = await remoteDefaultBranch()
+    assertThat(branches, hasItem(hasProperties({ name: defaultBranch })))
   })
+
+  const remoteDefaultBranch = async (): Promise<string> => {
+    const { stdout } = await localRepo.exec('ls-remote', ['--symref', 'origin', 'HEAD'])
+    const match = stdout.match(/^ref: refs\/heads\/(\S+)\s+HEAD/m)
+    if (!match) throw new Error(`Unable to determine the default branch of the remote repo:\n${stdout}`)
+    return match[1]
+  }
 
   it('Commits a file', async () => {
     const files = Files.fromJSON([{ path: 'path', content: 'content' }])
