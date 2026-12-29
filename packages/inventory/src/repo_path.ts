@@ -1,4 +1,4 @@
-import { RepoId } from 'git-en-boite-core'
+import { RepoId } from '@smartbear/git-en-boite-core'
 import path from 'path'
 import { TinyTypeOf } from 'tiny-types'
 

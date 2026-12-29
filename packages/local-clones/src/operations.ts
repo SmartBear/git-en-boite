@@ -13,8 +13,8 @@ import {
   RefName,
   Refs,
   RemoteUrl,
-} from 'git-en-boite-core'
-import { AsyncCommand, AsyncQuery } from 'git-en-boite-message-dispatch'
+} from '@smartbear/git-en-boite-core'
+import { AsyncCommand, AsyncQuery } from '@smartbear/git-en-boite-message-dispatch'
 
 export class Commit {
   protected constructor(

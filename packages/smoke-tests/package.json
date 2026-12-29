@@ -1,5 +1,5 @@
 {
-  "name": "git-en-boite-smoke-tests",
+  "name": "@smartbear/git-en-boite-smoke-tests",
   "version": "0.0.0",
   "description": "Smoke tests for Git-en-Boîte",
   "scripts": {
@@ -13,8 +13,8 @@
   "license": "ISC",
   "dependencies": {
     "@types/wait-on": "5.3.1",
-    "git-en-boite-core": "0.0.0",
-    "git-en-boite-local-clones": "0.0.0",
+    "@smartbear/git-en-boite-core": "0.0.0",
+    "@smartbear/git-en-boite-local-clones": "0.0.0",
     "hamjest": "3.7.3",
     "mocha": "10.0.0",
     "nanoid": "3.3.2",

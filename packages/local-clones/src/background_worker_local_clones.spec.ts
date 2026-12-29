@@ -1,5 +1,5 @@
-import { createConfig } from 'git-en-boite-config'
-import { RemoteUrl, WriteLogEvent } from 'git-en-boite-core'
+import { createConfig } from '@smartbear/git-en-boite-config'
+import { RemoteUrl, WriteLogEvent } from '@smartbear/git-en-boite-core'
 import {
   assertThat,
   contains,

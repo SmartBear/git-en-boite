@@ -14,7 +14,7 @@ import {
   RemoteUrl,
   RepoId,
   RepoSnapshot,
-} from 'git-en-boite-core'
+} from '@smartbear/git-en-boite-core'
 import {
   Commit,
   createBareRepo,
@@ -24,7 +24,7 @@ import {
   Init,
   LocalCommitRef,
   openBareRepo,
-} from 'git-en-boite-local-clones'
+} from '@smartbear/git-en-boite-local-clones'
 import { assertThat, contains, containsInAnyOrder, containsString, equalTo, fulfilled, not, promiseThat } from 'hamjest'
 
 import { isSuccess } from '../support/matchers/is_success'

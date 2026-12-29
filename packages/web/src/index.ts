@@ -1,4 +1,4 @@
-import { Application, WriteLogEvent } from 'git-en-boite-core'
+import { Application, WriteLogEvent } from '@smartbear/git-en-boite-core'
 import { Server } from 'http'
 
 import createWebApp from './create_web_app'

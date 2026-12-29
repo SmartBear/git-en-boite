@@ -1,7 +1,7 @@
 import { After, Before, Status } from '@cucumber/cucumber'
 import { World } from '../world'
 import Server from 'node-git-server'
-import { RemoteUrl, RepoId } from 'git-en-boite-core'
+import { RemoteUrl, RepoId } from '@smartbear/git-en-boite-core'
 import getPort from 'get-port'
 import path from 'path'
 import fs from 'fs'

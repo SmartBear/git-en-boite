@@ -1,4 +1,4 @@
-import { Application, QueryResult, RepoId, RepoSnapshot } from 'git-en-boite-core'
+import { Application, QueryResult, RepoId, RepoSnapshot } from '@smartbear/git-en-boite-core'
 import { assertThat, equalTo } from 'hamjest'
 import { Server } from 'http'
 import supertest, { SuperTest, Test } from 'supertest'

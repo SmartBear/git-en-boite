@@ -1,4 +1,4 @@
-import { DomainEvents, DomainRule, WriteLogEvent } from 'git-en-boite-core'
+import { DomainEvents, DomainRule, WriteLogEvent } from '@smartbear/git-en-boite-core'
 
 export const logDomainEvents =
   (log: WriteLogEvent): DomainRule =>

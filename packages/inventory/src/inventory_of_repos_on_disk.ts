@@ -7,7 +7,7 @@ import {
   NoSuchRepo,
   RepoAlreadyExists,
   Transaction,
-} from 'git-en-boite-core'
+} from '@smartbear/git-en-boite-core'
 import { RepoPath } from './repo_path'
 export class InventoryOfReposOnDisk implements InventoryOfRepos {
   constructor(

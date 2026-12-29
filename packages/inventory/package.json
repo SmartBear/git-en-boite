@@ -1,5 +1,5 @@
 {
-  "name": "git-en-boite-inventory",
+  "name": "@smartbear/git-en-boite-inventory",
   "version": "0.0.0",
   "description": "Adapter that holds the index of info about all repos",
   "main": "dist/index.js",
@@ -24,7 +24,7 @@
   },
   "homepage": "https://github.com/smartbear/git-en-boite#readme",
   "dependencies": {
-    "git-en-boite-core": "0.0.0",
+    "@smartbear/git-en-boite-core": "0.0.0",
     "tiny-types": "^1.16.1"
   },
   "devDependencies": {

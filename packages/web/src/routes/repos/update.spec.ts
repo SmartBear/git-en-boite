@@ -1,4 +1,4 @@
-import { AccessDenied, Application, InvalidRepoUrl, RemoteUrl, RepoId } from 'git-en-boite-core'
+import { AccessDenied, Application, InvalidRepoUrl, RemoteUrl, RepoId } from '@smartbear/git-en-boite-core'
 import { assertThat, equalTo } from 'hamjest'
 import { wasCalledWith } from 'hamjest-sinon'
 import { Server } from 'http'

@@ -1,6 +1,6 @@
-import { Config, createConfig } from 'git-en-boite-config'
-import { LogEvent, WriteLogEvent } from 'git-en-boite-core'
-import { setUpLogger } from 'git-en-boite-logging'
+import { Config, createConfig } from '@smartbear/git-en-boite-config'
+import { LogEvent, WriteLogEvent } from '@smartbear/git-en-boite-core'
+import { setUpLogger } from '@smartbear/git-en-boite-logging'
 
 const config = createConfig(process.env)
 const logThat = setUpLogger(

@@ -1,5 +1,5 @@
 import fs from 'fs'
-import { LocalClones } from 'git-en-boite-core'
+import { LocalClones } from '@smartbear/git-en-boite-core'
 import { assertThat, equalTo, promiseThat, rejected } from 'hamjest'
 import path from 'path'
 import { dirSync } from 'tmp'

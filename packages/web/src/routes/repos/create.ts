@@ -1,5 +1,5 @@
 import Router from '@koa/router'
-import { Application, RemoteUrl, RepoId } from 'git-en-boite-core'
+import { Application, RemoteUrl, RepoId } from '@smartbear/git-en-boite-core'
 import LinkHeader from 'http-link-header'
 import { Context } from 'koa'
 

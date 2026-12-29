@@ -1,4 +1,4 @@
-import { Application } from 'git-en-boite-core'
+import { Application } from '@smartbear/git-en-boite-core'
 import Router from '@koa/router'
 
 import commits from './commits/router'

@@ -1,6 +1,6 @@
 import { GitProcess } from 'dugite'
-import { GitFile, Files, FilePath, FileContent } from 'git-en-boite-core'
-import { AsyncQuery, Handle } from 'git-en-boite-message-dispatch'
+import { GitFile, Files, FilePath, FileContent } from '@smartbear/git-en-boite-core'
+import { AsyncQuery, Handle } from '@smartbear/git-en-boite-message-dispatch'
 import { PassThrough, Readable } from 'stream'
 import Split from 'stream-split'
 

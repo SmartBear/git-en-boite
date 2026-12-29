@@ -1,6 +1,6 @@
 import fs from 'fs'
-import { AccessDenied, InvalidRepoUrl, RemoteUrl, RepoId } from 'git-en-boite-core'
-import { AsyncCommand, Dispatch, messageDispatch } from 'git-en-boite-message-dispatch'
+import { AccessDenied, InvalidRepoUrl, RemoteUrl, RepoId } from '@smartbear/git-en-boite-core'
+import { AsyncCommand, Dispatch, messageDispatch } from '@smartbear/git-en-boite-message-dispatch'
 import { fulfilled, instanceOf, promiseThat, rejected } from 'hamjest'
 import { Suite } from 'mocha'
 import path from 'path'

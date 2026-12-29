@@ -1,14 +1,14 @@
 import { Before } from '@cucumber/cucumber'
 import { EventEmitter } from 'events'
-import { createConfig } from 'git-en-boite-config'
-import { DomainEvents, fetchRepoAfterConnected } from 'git-en-boite-core'
-import { DirectLocalClones } from 'git-en-boite-local-clones'
-import { InventoryOfReposOnDisk } from 'git-en-boite-inventory'
+import { createConfig } from '@smartbear/git-en-boite-config'
+import { DomainEvents, fetchRepoAfterConnected } from '@smartbear/git-en-boite-core'
+import { DirectLocalClones } from '@smartbear/git-en-boite-local-clones'
+import { InventoryOfReposOnDisk } from '@smartbear/git-en-boite-inventory'
 import { dirSync } from 'tmp'
 
-import { LaBoîte, logDomainEvents } from 'git-en-boite-app'
+import { LaBoîte, logDomainEvents } from '@smartbear/git-en-boite-app'
 import { World } from '../world'
-import { setUpLogger } from 'git-en-boite-logging'
+import { setUpLogger } from '@smartbear/git-en-boite-logging'
 const config = createConfig()
 console.log(`Starting acceptance tests with config: 🥁\n${JSON.stringify(config, null, 2)}\n`)
 

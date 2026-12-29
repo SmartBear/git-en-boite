@@ -12,8 +12,8 @@ import {
   Refs,
   RemoteUrl,
   UnknownValue,
-} from 'git-en-boite-core'
-import { Dispatch } from 'git-en-boite-message-dispatch'
+} from '@smartbear/git-en-boite-core'
+import { Dispatch } from '@smartbear/git-en-boite-message-dispatch'
 
 import { createBareRepo, openBareRepo } from './bare_repo'
 import { Commit, Connect, Fetch, GetConfig, GetRefs, Push, RepoProtocol, ShowFile } from './operations'

@@ -1,4 +1,4 @@
-import { AsyncQuery, Handle } from 'git-en-boite-message-dispatch'
+import { AsyncQuery, Handle } from '@smartbear/git-en-boite-message-dispatch'
 import { Config, GetConfig } from '../operations'
 import { GitDirectory } from '../git_directory'
 

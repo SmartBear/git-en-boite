@@ -1,4 +1,4 @@
-import { Application, RepoId } from 'git-en-boite-core'
+import { Application, RepoId } from '@smartbear/git-en-boite-core'
 import { Context } from 'koa'
 import Router from '@koa/router'
 import { handleRepoErrors } from './handleRepoErrors'

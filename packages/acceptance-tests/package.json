@@ -1,5 +1,5 @@
 {
-  "name": "git-en-boite-acceptance-tests",
+  "name": "@smartbear/git-en-boite-acceptance-tests",
   "version": "0.0.0",
   "description": "Acceptance tests automation cod",
   "scripts": {
@@ -19,11 +19,11 @@
     "bullmq": "1.78.2",
     "eventsource": "2.0.2",
     "get-port": "5.1.1",
-    "git-en-boite-app": "0.0.0",
-    "git-en-boite-core": "0.0.0",
-    "git-en-boite-inventory": "0.0.0",
-    "git-en-boite-local-clones": "0.0.0",
-    "git-en-boite-web": "0.0.0",
+    "@smartbear/git-en-boite-app": "0.0.0",
+    "@smartbear/git-en-boite-core": "0.0.0",
+    "@smartbear/git-en-boite-inventory": "0.0.0",
+    "@smartbear/git-en-boite-local-clones": "0.0.0",
+    "@smartbear/git-en-boite-web": "0.0.0",
     "tiny-types": "1.23.0",
     "ts-node": "10.8.0",
     "ts-node-dev": "1.1.8",

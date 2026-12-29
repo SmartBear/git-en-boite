@@ -1,4 +1,4 @@
-import { LogEvent, WriteLogEvent } from 'git-en-boite-core'
+import { LogEvent, WriteLogEvent } from '@smartbear/git-en-boite-core'
 import * as pino from 'pino'
 
 import { LoggingOptions } from './LoggingOptions'

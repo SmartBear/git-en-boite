@@ -1,4 +1,4 @@
-import { AsyncCommand, Handle } from 'git-en-boite-message-dispatch'
+import { AsyncCommand, Handle } from '@smartbear/git-en-boite-message-dispatch'
 import { Push } from '../operations'
 import { GitDirectory } from '../git_directory'
 

@@ -17,8 +17,8 @@ import {
   RemoteUrl,
   RepoId,
   UnknownValue,
-} from 'git-en-boite-core'
-import { Dispatch } from 'git-en-boite-message-dispatch'
+} from '@smartbear/git-en-boite-core'
+import { Dispatch } from '@smartbear/git-en-boite-message-dispatch'
 import { assertThat, equalTo, fulfilled, instanceOf, matchesPattern, promiseThat, rejected } from 'hamjest'
 import path from 'path'
 import { dirSync } from 'tmp'

@@ -2,7 +2,7 @@ import { ServerResponse } from 'http'
 import { IncomingMessage } from 'http'
 import { Middleware } from 'koa'
 import * as Koa from 'koa'
-import { LogEvent, WriteLogEvent } from 'git-en-boite-core'
+import { LogEvent, WriteLogEvent } from '@smartbear/git-en-boite-core'
 
 const incomingHttpRequest = (req: IncomingMessage): LogEvent => ({
   level: 'info',

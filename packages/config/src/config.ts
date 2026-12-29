@@ -1,5 +1,5 @@
 import * as getEnv from 'env-var'
-import { LoggingOptions } from 'git-en-boite-logging'
+import { LoggingOptions } from '@smartbear/git-en-boite-logging'
 
 export interface Config {
   git: GitOptions

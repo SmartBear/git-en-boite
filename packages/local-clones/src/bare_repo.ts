@@ -1,5 +1,5 @@
 import fs from 'fs'
-import { Dispatch, messageDispatch } from 'git-en-boite-message-dispatch'
+import { Dispatch, messageDispatch } from '@smartbear/git-en-boite-message-dispatch'
 
 import { GitDirectory } from './git_directory'
 import {

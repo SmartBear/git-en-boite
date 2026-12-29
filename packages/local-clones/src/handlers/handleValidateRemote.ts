@@ -1,5 +1,5 @@
-import { AccessDenied, InvalidRepoUrl } from 'git-en-boite-core'
-import { AsyncCommand, Handle } from 'git-en-boite-message-dispatch'
+import { AccessDenied, InvalidRepoUrl } from '@smartbear/git-en-boite-core'
+import { AsyncCommand, Handle } from '@smartbear/git-en-boite-message-dispatch'
 import { nanoid } from 'nanoid'
 
 import { GitCommandError } from '../git_command_error'

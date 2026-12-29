@@ -6,7 +6,7 @@ import {
   Repo,
   RepoAlreadyExists,
   RepoId,
-} from 'git-en-boite-core'
+} from '@smartbear/git-en-boite-core'
 import { assertThat, defined, equalTo, falsey, hasProperty, promiseThat, rejected, truthy } from 'hamjest'
 import { wasCalled } from 'hamjest-sinon'
 import { dirSync } from 'tmp'

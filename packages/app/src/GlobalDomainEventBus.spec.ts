@@ -1,5 +1,5 @@
-import { createConfig } from 'git-en-boite-config'
-import { DomainEventBus, RepoConnected, RepoFetched, RepoId } from 'git-en-boite-core'
+import { createConfig } from '@smartbear/git-en-boite-config'
+import { DomainEventBus, RepoConnected, RepoFetched, RepoId } from '@smartbear/git-en-boite-core'
 import { assertThat, equalTo } from 'hamjest'
 import EventEmitter from 'events'
 

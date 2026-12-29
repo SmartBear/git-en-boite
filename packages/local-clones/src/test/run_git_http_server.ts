@@ -1,4 +1,4 @@
-import { RemoteUrl, RepoId } from 'git-en-boite-core'
+import { RemoteUrl, RepoId } from '@smartbear/git-en-boite-core'
 import Server from 'node-git-server'
 
 type ServerOptions = {

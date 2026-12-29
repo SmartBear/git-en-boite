@@ -1,5 +1,5 @@
 {
-  "name": "git-en-boite-message-dispatch",
+  "name": "@smartbear/git-en-boite-message-dispatch",
   "version": "0.0.0",
   "description": "",
   "main": "dist/index.js",

@@ -1,6 +1,6 @@
 import { Context } from 'koa'
 import Router from '@koa/router'
-import { Application, CommitName, FilePath, RepoId } from 'git-en-boite-core'
+import { Application, CommitName, FilePath, RepoId } from '@smartbear/git-en-boite-core'
 
 export default (app: Application): Router =>
   new Router().get('/(.*)', async (ctx: Context) => {

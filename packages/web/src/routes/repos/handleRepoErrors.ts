@@ -1,4 +1,4 @@
-import { AccessDenied, InvalidRepoUrl, LockedByAnotherProcess, Unauthorized } from 'git-en-boite-core'
+import { AccessDenied, InvalidRepoUrl, LockedByAnotherProcess, Unauthorized } from '@smartbear/git-en-boite-core'
 import { Context, Next } from 'koa'
 
 export async function handleRepoErrors(ctx: Context, next: Next): Promise<void> {

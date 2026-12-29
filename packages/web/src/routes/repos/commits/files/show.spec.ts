@@ -1,4 +1,4 @@
-import { Application, CommitName, FileContent, FilePath, QueryResult, RepoId } from 'git-en-boite-core'
+import { Application, CommitName, FileContent, FilePath, QueryResult, RepoId } from '@smartbear/git-en-boite-core'
 import supertest, { SuperTest, Test } from 'supertest'
 import { StubbedInstance, stubInterface } from 'ts-sinon'
 import { Server } from 'http'
