@@ -1,5 +1,5 @@
 import Router from '@koa/router'
-import { DomainEvent, DomainEvents, EventName, ExposesDomainEvents, RepoId } from 'git-en-boite-core'
+import { DomainEvent, DomainEvents, EventName, ExposesDomainEvents, RepoId } from '@smartbear/git-en-boite-core'
 import { Context } from 'koa'
 import { ServerSentEventsResponse } from '../../../ServerSentEventsResponse'
 

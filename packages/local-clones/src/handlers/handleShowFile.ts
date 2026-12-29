@@ -1,7 +1,7 @@
-import { AsyncQuery, Handle } from 'git-en-boite-message-dispatch'
+import { AsyncQuery, Handle } from '@smartbear/git-en-boite-message-dispatch'
 import { ShowFile } from '../operations'
 import { GitDirectory } from '../git_directory'
-import { FileContent, FileNotFound, UnknownFileContent } from 'git-en-boite-core'
+import { FileContent, FileNotFound, UnknownFileContent } from '@smartbear/git-en-boite-core'
 
 export const handleShowFile: Handle<GitDirectory, AsyncQuery<ShowFile, FileContent>> = async (
   repo: GitDirectory,

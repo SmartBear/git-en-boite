@@ -1,6 +1,6 @@
 import { After, Given, Then, When } from '@cucumber/cucumber'
 import EventSource from 'eventsource'
-import { DomainEvents, EventName, RepoId } from 'git-en-boite-core'
+import { DomainEvents, EventName, RepoId } from '@smartbear/git-en-boite-core'
 import { assertThat, equalTo, fulfilled, hasItem, hasProperty, promiseThat } from 'hamjest'
 
 import { World } from '../support/world'

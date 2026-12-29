@@ -1,5 +1,5 @@
 import fs from 'fs'
-import { AsyncCommand, AsyncQuery, Dispatch, messageDispatch } from 'git-en-boite-message-dispatch'
+import { AsyncCommand, AsyncQuery, Dispatch, messageDispatch } from '@smartbear/git-en-boite-message-dispatch'
 import { assertThat, equalTo } from 'hamjest'
 import path from 'path'
 import { dirSync } from 'tmp'

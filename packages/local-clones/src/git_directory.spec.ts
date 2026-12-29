@@ -1,5 +1,5 @@
 import fs from 'fs'
-import { AccessDenied, RepoId } from 'git-en-boite-core'
+import { AccessDenied, RepoId } from '@smartbear/git-en-boite-core'
 import {
   assertThat,
   containsString,

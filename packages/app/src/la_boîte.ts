@@ -13,7 +13,7 @@ import {
   RepoId,
   RepoSnapshot,
   SubscribesToDomainEvents,
-} from 'git-en-boite-core'
+} from '@smartbear/git-en-boite-core'
 
 export class LaBoîte implements Application {
   constructor(

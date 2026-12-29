@@ -1,4 +1,4 @@
-import { DomainEventBus, DomainEvents, EventName, fromJSON } from 'git-en-boite-core'
+import { DomainEventBus, DomainEvents, EventName, fromJSON } from '@smartbear/git-en-boite-core'
 import IORedis, { Redis } from 'ioredis'
 import EventEmitter from 'events'
 

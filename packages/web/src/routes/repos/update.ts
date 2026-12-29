@@ -1,4 +1,4 @@
-import { Application, RemoteUrl, RepoId } from 'git-en-boite-core'
+import { Application, RemoteUrl, RepoId } from '@smartbear/git-en-boite-core'
 import { Context } from 'koa'
 import Router from '@koa/router'
 import validateRequestBody from '../../validate_request'

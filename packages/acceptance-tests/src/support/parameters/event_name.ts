@@ -1,5 +1,5 @@
 import { defineParameterType } from '@cucumber/cucumber'
-import { DomainEvents, EventName } from 'git-en-boite-core'
+import { DomainEvents, EventName } from '@smartbear/git-en-boite-core'
 
 defineParameterType({
   name: 'EventName',

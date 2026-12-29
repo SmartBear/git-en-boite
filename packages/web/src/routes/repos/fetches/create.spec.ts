@@ -1,4 +1,4 @@
-import { Application, RepoId } from 'git-en-boite-core'
+import { Application, RepoId } from '@smartbear/git-en-boite-core'
 import { assertThat } from 'hamjest'
 import { wasCalledWith } from 'hamjest-sinon'
 import { Server } from 'http'

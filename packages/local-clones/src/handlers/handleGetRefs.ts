@@ -1,5 +1,5 @@
-import { AsyncQuery, Handle } from 'git-en-boite-message-dispatch'
-import { Ref, RefName, Refs, CommitName } from 'git-en-boite-core'
+import { AsyncQuery, Handle } from '@smartbear/git-en-boite-message-dispatch'
+import { Ref, RefName, Refs, CommitName } from '@smartbear/git-en-boite-core'
 import { GetRefs } from '../operations'
 import { GitDirectory } from '../git_directory'
 

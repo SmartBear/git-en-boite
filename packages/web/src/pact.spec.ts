@@ -1,5 +1,5 @@
 import { Verifier, VerifierOptions } from '@pact-foundation/pact'
-import { Application, FileContent, QueryResult, RepoId, Unauthorized } from 'git-en-boite-core'
+import { Application, FileContent, QueryResult, RepoId, Unauthorized } from '@smartbear/git-en-boite-core'
 import { Server } from 'http'
 import path from 'path'
 import { StubbedInstance, stubInterface } from 'ts-sinon'

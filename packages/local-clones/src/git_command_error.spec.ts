@@ -1,4 +1,4 @@
-import { AccessDenied, FileNotFound, LockedByAnotherProcess } from 'git-en-boite-core'
+import { AccessDenied, FileNotFound, LockedByAnotherProcess } from '@smartbear/git-en-boite-core'
 import { assertThat, equalTo, instanceOf, is } from 'hamjest'
 
 import { GitCommandError } from './git_command_error'

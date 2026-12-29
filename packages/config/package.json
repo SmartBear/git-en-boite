@@ -1,5 +1,5 @@
 {
-  "name": "git-en-boite-config",
+  "name": "@smartbear/git-en-boite-config",
   "version": "0.0.0",
   "description": "Environment & configuration settings for git-en-boite",
   "main": "dist/index.js",
@@ -28,7 +28,7 @@
   "homepage": "https://github.com/smartbear/git-en-boite#readme",
   "dependencies": {
     "env-var": "^7.0.1",
-    "git-en-boite-logging": "0.0.0",
+    "@smartbear/git-en-boite-logging": "0.0.0",
     "ioredis": "^4.27.3"
   },
   "devDependencies": {

@@ -1,5 +1,5 @@
 import { defineParameterType } from '@cucumber/cucumber'
-import { BranchName } from 'git-en-boite-core'
+import { BranchName } from '@smartbear/git-en-boite-core'
 
 defineParameterType({
   name: 'BranchName',

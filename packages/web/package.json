@@ -1,5 +1,5 @@
 {
-  "name": "git-en-boite-web",
+  "name": "@smartbear/git-en-boite-web",
   "version": "0.0.0",
   "description": "HTTP API Gateway for git-en-boite",
   "main": "dist/index.js",
@@ -33,7 +33,7 @@
     "@types/koa__router": "^8.0.4",
     "ajv": "^8.5.0",
     "cabin": "^9.0.4",
-    "git-en-boite-core": "0.0.0",
+    "@smartbear/git-en-boite-core": "0.0.0",
     "http-link-header": "^1.0.3",
     "koa": "^2.15.4",
     "koa-bodyparser": "^4.3.0",

@@ -1,7 +1,7 @@
 import request from 'supertest'
 import { Before, After } from '@cucumber/cucumber'
 import { Server } from 'http'
-import { startWebServer } from 'git-en-boite-web'
+import { startWebServer } from '@smartbear/git-en-boite-web'
 import { World } from '../world'
 
 let webServer: Server

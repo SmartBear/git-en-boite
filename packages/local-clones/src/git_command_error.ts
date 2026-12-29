@@ -1,5 +1,5 @@
 import { IGitResult } from 'dugite'
-import { AccessDenied, FileNotFound, LockedByAnotherProcess } from 'git-en-boite-core'
+import { AccessDenied, FileNotFound, LockedByAnotherProcess } from '@smartbear/git-en-boite-core'
 
 export class GitCommandError extends Error {
   static for(cmd: string, args: string[], result: IGitResult): AccessDenied | GitCommandError {

@@ -7,7 +7,7 @@ import {
   RemoteUrl,
   RepoId,
   WriteLogEvent,
-} from 'git-en-boite-core'
+} from '@smartbear/git-en-boite-core'
 import { Response, SuperTest, Test } from 'supertest'
 
 export type World = {

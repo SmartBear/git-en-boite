@@ -1,4 +1,13 @@
-import { Application, Author, BranchName, CommitMessage, Email, Files, NameOfPerson, RepoId } from 'git-en-boite-core'
+import {
+  Application,
+  Author,
+  BranchName,
+  CommitMessage,
+  Email,
+  Files,
+  NameOfPerson,
+  RepoId,
+} from '@smartbear/git-en-boite-core'
 import { assertThat, equalTo } from 'hamjest'
 import { wasCalledWith } from 'hamjest-sinon'
 import { Server } from 'http'

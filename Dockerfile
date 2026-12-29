@@ -8,7 +8,7 @@ COPY packages packages
 COPY tsconfig.json .
 COPY yarn.lock .
 
-RUN yarn install --production
+RUN yarn install --production --frozen-lockfile
 
 ARG git_ref
 ENV git_ref=$git_ref

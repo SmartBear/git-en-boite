@@ -1,4 +1,4 @@
-import { BackgroundWorkerLocalClones, DirectLocalClones } from 'git-en-boite-local-clones'
+import { BackgroundWorkerLocalClones, DirectLocalClones } from '@smartbear/git-en-boite-local-clones'
 
 import { runProcess } from './runProcess'
 

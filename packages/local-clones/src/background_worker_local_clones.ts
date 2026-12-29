@@ -18,7 +18,7 @@ import {
   FilePath,
   CommitName,
   UnknownValue,
-} from 'git-en-boite-core'
+} from '@smartbear/git-en-boite-core'
 import IORedis from 'ioredis'
 
 import { DirectLocalClones } from './direct_local_clone'

@@ -10,8 +10,8 @@ import {
   Email,
   FilePath,
   FileContent,
-} from 'git-en-boite-core'
-import { AsyncCommand, Dispatch, messageDispatch } from 'git-en-boite-message-dispatch'
+} from '@smartbear/git-en-boite-core'
+import { AsyncCommand, Dispatch, messageDispatch } from '@smartbear/git-en-boite-message-dispatch'
 import { assertThat, containsInAnyOrder, containsString, containsStrings, equalTo, not } from 'hamjest'
 import path from 'path'
 import { dirSync } from 'tmp'

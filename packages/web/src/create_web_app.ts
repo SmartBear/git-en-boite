@@ -1,9 +1,9 @@
 import Router from '@koa/router'
-import { WriteLogEvent } from 'git-en-boite-core'
+import { WriteLogEvent } from '@smartbear/git-en-boite-core'
 import Koa, { Context } from 'koa'
 import bodyParser from 'koa-bodyparser'
 import cors from 'koa2-cors'
-import { logErrorsFrom, makeHttpLoggingMiddleware } from 'git-en-boite-logging'
+import { logErrorsFrom, makeHttpLoggingMiddleware } from '@smartbear/git-en-boite-logging'
 
 const throwErrors = new Router()
   .get('/error', (ctx: Context) => ctx.throw('An error', { some: 'metadata' }))

@@ -1,5 +1,5 @@
 import Router from '@koa/router'
-import { Application, RepoId } from 'git-en-boite-core'
+import { Application, RepoId } from '@smartbear/git-en-boite-core'
 import { Context } from 'koa'
 
 import { handleRepoErrors } from './../handleRepoErrors'

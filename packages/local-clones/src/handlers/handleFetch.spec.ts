@@ -1,6 +1,6 @@
 import fs from 'fs'
-import { BranchName, CommitName, RemoteUrl } from 'git-en-boite-core'
-import { AsyncCommand, Dispatch, messageDispatch } from 'git-en-boite-message-dispatch'
+import { BranchName, CommitName, RemoteUrl } from '@smartbear/git-en-boite-core'
+import { AsyncCommand, Dispatch, messageDispatch } from '@smartbear/git-en-boite-message-dispatch'
 import { equalTo, fulfilled, hasProperty, isRejectedWith, matchesPattern, promiseThat, startsWith } from 'hamjest'
 import path from 'path'
 import { dirSync } from 'tmp'
